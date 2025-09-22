@@ -1,0 +1,3 @@
+# pack-refs with: peeled fully-peeled sorted 
+9ec57fd916d921029aec80ee76ad3d97d5e5dc7a refs/heads/main
+5246ca03c04fa5ef077ded51134646051ec903ae refs/heads/project/hello-world
